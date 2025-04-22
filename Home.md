@@ -62,6 +62,12 @@ In this lab, we worked with AI to create a code that can be read through databas
   <em>Figure 1. ChatGPT prompts </em>
 </p>
 
+The url for our Streamlit app is below
+leahmakennalab10.streamlit.app
+
+The url for our repository is below
+github.com/LeahMoylan/Lab10
+
 # Discussion
 
 # Conclusion
