@@ -45,6 +45,7 @@ In this lab, we worked with AI to create a code that can be read through databas
 
 # Test Equipment
 * ChatGPT
+* Streamlit
 * Dr. Jarro
 
 # Test Procedures
