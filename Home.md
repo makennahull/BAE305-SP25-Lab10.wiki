@@ -57,16 +57,16 @@ In this lab, we worked with AI to create a code that can be read through databas
 
 # Test Results
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab6/blob/main/Screenshot 2025-04-22 111933.png">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab10/blob/main/Screenshot 2025-04-22 111933.png">
 </p>
 <p align="center">
   <em>Figure 1. ChatGPT prompts </em>
 </p>
 
-The url for our Streamlit app is below
+The url for our Streamlit app is:
 leahmakennalab10.streamlit.app
 
-The url for our repository is below
+The url for our repository is:
 github.com/LeahMoylan/Lab10
 
 # Discussion
