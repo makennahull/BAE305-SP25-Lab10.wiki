@@ -3,7 +3,7 @@
 * Date submitted: April 23rd, 2025
 
 # Summary 
-In this lab, we worked with AI to create a code that can be read through databases to display only the necessary information. Once the code could correctly locate specific information, we asked AI to help us create an app that displays the wanted information on a map. 
+The goal of this lab was to become familiar with using AI to develop software. In this lab, we worked with ChatGPT to create a code that can be read through databases to display only the necessary information. Once the code could correctly locate specific information, we asked AI to help us create an app that displays the wanted information on a map. 
 
 # Materials
 * Computer with internet access
@@ -72,7 +72,7 @@ github.com/LeahMoylan/Lab10
 # Discussion
 
 # Conclusion
-In conclusion,
+In conclusion, AI is becoming more and more integrated in our culture, making it an important technology to become familiar with. This lab showed us that certain projects can take significantly less time when AI is used to assist. 
 
 
  
