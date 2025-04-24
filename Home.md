@@ -70,9 +70,10 @@ The url for our repository is:
 github.com/LeahMoylan/Lab10
 
 # Discussion
+For this lab, we used the premium version of ChatGPT. Having this application made it easier to upload Excel sheets into chat to be integrated into the code and later the app. However, this version of ChatGPT takes significantly longer to respond to your prompts, as it seemingly is formulating a stronger answer than using the free version of ChatGPT. Since we had only recently subscribed to ChatGPT Plus, this different formatting for responses was not something we anticipated. With time, the plus version of chat will become more familiar, and we will be able to adjust our inputs to ChatGPT accordingly. 
 
 # Conclusion
-In conclusion, AI is becoming more and more integrated in our culture, making it an important technology to become familiar with. This lab showed us that certain projects can take significantly less time when AI is used to assist. 
+In conclusion, AI is becoming more and more integrated into our culture, making it an important technology with which to become familiar. This lab showed us that certain projects can take significantly less time when AI is used to assist. We were able to create an app that sorts through given data sheets to share only the requested information with the user.  
 
 
  
